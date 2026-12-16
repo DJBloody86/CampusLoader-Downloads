@@ -4,17 +4,32 @@ CampusLoader lädt das Unterrichtsmaterial deiner Kurse aus dem **WBS eCampus** 
 
 > Kein offizielles Programm der WBS TRAINING SE. Deine Anmeldung bleibt auf deinem Rechner und wird nirgendwohin gesendet außer an den eCampus.
 
-## ⬇️ Download
+## ⬇️ Download – du brauchst nur **eine** Datei
 
-Die neueste Version findest du immer unter **[Releases](../../releases/latest)**:
+### 🪟 Windows 10/11
+👉 **[CampusLoader.exe herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader.exe)**
 
-| Datei | Für |
+Nur diese eine Datei – **kein ZIP nötig**. Doppelklicken, fertig.
+
+> Beim ersten Start erscheint evtl. „Der Computer wurde durch Windows geschützt“, weil das Programm nicht signiert ist. Dann auf **Weitere Informationen → Trotzdem ausführen** klicken.
+
+### 🍎 Mac und 🐧 Linux (z. B. CachyOS)
+👉 **[CampusLoader-Mac-Linux.zip herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader-Mac-Linux.zip)**
+
+ZIP entpacken, im Terminal in den Ordner wechseln und `bash install.sh` ausführen. Danach liegt CampusLoader im Programme-Ordner bzw. im Startmenü.
+
+### Schon installiert?
+Dann musst du **nichts** herunterladen. Neue Versionen meldet CampusLoader selbst – einfach im Programm auf **„Jetzt aktualisieren“** klicken.
+
+<details>
+<summary>Die anderen Dateien bei den Releases (brauchst du normalerweise nicht)</summary>
+
+| Datei | Wofür |
 |---|---|
-| **CampusLoader.exe** | Windows 10/11 – einfach herunterladen und doppelklicken, keine Installation nötig |
-| CampusLoader-Windows.zip | Windows – Variante mit Installation (Startmenü + Desktop-Symbol) |
-| CampusLoader-Mac-Linux.zip | macOS und Linux (z. B. CachyOS): entpacken, dann `bash install.sh` im Terminal |
+| CampusLoader-Windows.zip | Ausweichlösung für Windows, falls die .exe nicht startet (z. B. vom Virenscanner blockiert). Installiert sich mit Python. |
+| sprachen.json | Holt sich das Programm beim Update automatisch. |
 
-**Windows-Hinweis:** Beim ersten Start erscheint evtl. „Der Computer wurde durch Windows geschützt“, weil das Programm nicht signiert ist. Dann auf **Weitere Informationen → Trotzdem ausführen** klicken.
+</details>
 
 ## So geht's
 
@@ -26,7 +41,10 @@ Die neueste Version findest du immer unter **[Releases](../../releases/latest)**
 
 - Unterrichtsmaterial mit Ordnerstruktur laden, mehrere Kurse
 - Speichern im eigenen Ordner oder in **OneDrive** (auf Wunsch „nur in der Cloud“)
+- **Automatisch nach Neuem suchen** – z. B. stündlich, auch wenn das Fenster zu ist, mit Mitteilung
+- **Erinnerungen** an Abgaben und Termine (1 Tag / 3 Std. / 1 Std. vorher)
 - **Was ist neu?** – zuletzt geladene Dateien auf einen Blick
 - **Termine & Aufgaben** aus dem eCampus-Kalender, auch als Abo fürs Handy
 - **Statistik**, helles/dunkles Design und eigene Farbe
+- **Sprachen:** Deutsch, English, Türkçe, العربية, Українська, Русский
 - **Automatische Updates** – neue Versionen werden im Programm angezeigt und mit einem Klick installiert
