@@ -1,0 +1,38 @@
+name: 🐞 Problem melden / Report a problem
+description: Etwas funktioniert nicht? Hier melden. – Something doesn't work? Report it here.
+title: "Problem: "
+labels: ["Problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du das Problem meldest! Bitte **keine Passwörter oder persönlichen Daten** eintragen.
+        Thanks for reporting! Please **don't enter passwords or personal data**. You can write in any language.
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: z. B. „Beim Herunterladen kommt die Meldung …“
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Was hast du vorher gemacht? / What did you do before?
+      description: z. B. „Kurs hinzugefügt, dann auf Herunterladen geklickt“
+  - type: input
+    id: system
+    attributes:
+      label: Computer / Computer
+      description: Windows, Mac oder Linux
+  - type: input
+    id: version
+    attributes:
+      label: CampusLoader-Version
+      description: steht unten links im Programm
+  - type: textarea
+    id: diagnose
+    attributes:
+      label: Technische Angaben / Technical details
+      description: Wird automatisch ausgefüllt, wenn du im Programm auf „Problem melden“ klickst. Enthält keine Passwörter und keine Anmeldedaten.
+      render: text
