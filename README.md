@@ -9,14 +9,21 @@ CampusLoader lädt das Unterrichtsmaterial deiner Kurse aus dem **WBS eCampus** 
 ### 🪟 Windows 10/11
 👉 **[CampusLoader.exe herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader.exe)**
 
-Nur diese eine Datei – **kein ZIP nötig**. Doppelklicken, fertig.
+Doppelklicken, fertig – kein ZIP nötig.
 
 > Beim ersten Start erscheint evtl. „Der Computer wurde durch Windows geschützt“, weil das Programm nicht signiert ist. Dann auf **Weitere Informationen → Trotzdem ausführen** klicken.
 
-### 🍎 Mac und 🐧 Linux (z. B. CachyOS)
-👉 **[CampusLoader-Mac-Linux.zip herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader-Mac-Linux.zip)**
+### 🍎 Mac (macOS 11 oder neuer, Apple-Chip und Intel)
+👉 **[CampusLoader-Mac.dmg herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader-Mac.dmg)**
 
-ZIP entpacken, im Terminal in den Ordner wechseln und `bash install.sh` ausführen. Danach liegt CampusLoader im Programme-Ordner bzw. im Startmenü.
+Öffnen und **CampusLoader** auf den Ordner **Programme** ziehen. Fertig – kein Terminal nötig.
+
+> Beim ersten Start meldet macOS evtl. „CampusLoader wurde nicht geöffnet“, weil das Programm nicht bei Apple registriert ist. Dann: **Systemeinstellungen → Datenschutz & Sicherheit** → ganz unten bei „CampusLoader“ auf **Dennoch öffnen** klicken und bestätigen. Das ist nur einmal nötig.
+
+### 🐧 Linux (z. B. CachyOS, Ubuntu, Fedora)
+👉 **[CampusLoader-Linux.AppImage herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader-Linux.AppImage)**
+
+Doppelklicken. Falls gefragt wird, ob die Datei ausführbar gemacht werden soll: **Ja**. (Sonst: Rechtsklick → Eigenschaften → „Ausführbar“ anhaken.) CampusLoader trägt sich danach selbst ins Startmenü ein.
 
 ### Schon installiert?
 Dann musst du **nichts** herunterladen. Neue Versionen meldet CampusLoader selbst – einfach im Programm auf **„Jetzt aktualisieren“** klicken.
@@ -27,6 +34,7 @@ Dann musst du **nichts** herunterladen. Neue Versionen meldet CampusLoader selbs
 | Datei | Wofür |
 |---|---|
 | CampusLoader-Windows.zip | Ausweichlösung für Windows, falls die .exe nicht startet (z. B. vom Virenscanner blockiert). Installiert sich mit Python. |
+| CampusLoader-Mac-Linux.zip | Ausweichlösung für Mac/Linux mit Python und Terminal (`bash install.sh`). |
 | sprachen.json | Holt sich das Programm beim Update automatisch. |
 
 </details>
