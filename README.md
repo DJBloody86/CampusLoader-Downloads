@@ -39,6 +39,10 @@ Dann musst du **nichts** herunterladen. Neue Versionen meldet CampusLoader selbs
 
 </details>
 
+## 🐞 Problem gefunden?
+
+Im Programm unter **Einstellungen → Problem melden** – dann ist eine Meldung mit den technischen Angaben schon vorbereitet (ohne Passwörter und Dateinamen). Oder direkt hier: **[Problem melden](https://github.com/DJBloody86/CampusLoader-Downloads/issues/new?template=problem.yml)**. Du brauchst dafür ein kostenloses GitHub-Konto.
+
 ## So geht's
 
 1. Programm starten und im Microsoft-Fenster mit deinem **WBS-Konto** anmelden.
