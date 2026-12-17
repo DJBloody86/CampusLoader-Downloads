@@ -41,7 +41,8 @@ Dann musst du **nichts** herunterladen. Neue Versionen meldet CampusLoader selbs
 
 ## 🐞 Problem gefunden?
 
-Im Programm unter **Einstellungen → Problem melden** – dann ist eine Meldung mit den technischen Angaben schon vorbereitet (ohne Passwörter und Dateinamen). Oder direkt hier: **[Problem melden](https://github.com/DJBloody86/CampusLoader-Downloads/issues/new?template=problem.yml)**. Du brauchst dafür ein kostenloses GitHub-Konto.
+Im Programm unter **Einstellungen → Hilfe → Problem melden**. Es öffnet sich eine fertige E-Mail mit den technischen Angaben (ohne Passwörter, Anmeldedaten und Dateinamen) – du schreibst nur kurz dazu, was passiert ist. Kein Konto nötig.
+Wer ein GitHub-Konto hat, kann auch hier melden: **[Problem melden](https://github.com/DJBloody86/CampusLoader-Downloads/issues/new?template=problem.yml)**.
 
 ## So geht's
 
