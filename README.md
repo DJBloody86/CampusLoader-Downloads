@@ -11,7 +11,15 @@ CampusLoader lädt das Unterrichtsmaterial deiner Kurse aus dem **WBS eCampus** 
 
 Doppelklicken, fertig – kein ZIP nötig.
 
-> Beim ersten Start erscheint evtl. „Der Computer wurde durch Windows geschützt“, weil das Programm nicht signiert ist. Dann auf **Weitere Informationen → Trotzdem ausführen** klicken.
+> **Windows blockiert das Programm?** Das liegt daran, dass CampusLoader (noch) nicht digital signiert ist – das Programm selbst ist harmlos.
+>
+> - **„Der Computer wurde durch Windows geschützt“:** auf **Weitere Informationen → Trotzdem ausführen** klicken.
+> - **„Smart App Control hat diese App blockiert“** (Windows 11, ohne „Trotzdem ausführen“):
+>   1. Rechtsklick auf die heruntergeladene **CampusLoader.exe** → **Eigenschaften**
+>   2. Auf der Registerkarte **Allgemein** ganz unten bei „Diese Datei stammt von einem anderen Computer …“ das Häkchen **Zulassen** setzen
+>   3. **OK** klicken und CampusLoader erneut doppelklicken
+>
+>   Smart App Control musst du dafür **nicht** ausschalten.
 
 ### 🍎 Mac (macOS 11 oder neuer, Apple-Chip und Intel)
 👉 **[CampusLoader-Mac.dmg herunterladen](https://github.com/DJBloody86/CampusLoader-Downloads/releases/latest/download/CampusLoader-Mac.dmg)**
